@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-11-28T02:37:10Z",
+  "generated_at": "2026-11-29T01:10:43Z",
   "lives": [
     {
       "name": "合并直播 · 央视卫视地方（推荐）",
@@ -16,6 +16,11 @@
       "name": "经典电视剧",
       "type": 0,
       "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt"
+    },
+    {
+      "name": "夜空1",
+      "type": 0,
+      "url": "https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt"
     },
     {
       "name": "很少",
@@ -85,6 +90,14 @@
       "url": "https://52xiaobai.cn/ceshi/zb.php"
     },
     {
+      "name": "x315601",
+      "type": 0,
+      "url": "http://x315601.serv00.net/10.php",
+      "epg": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/?ch={name}&date={date}",
+      "logo": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/logo/{name}.png",
+      "ua": "okhttp/3.15"
+    },
+    {
       "name": "crzb",
       "type": 0,
       "url": "http://bwind.fr.to/m3u/crzb.txt",
@@ -93,21 +106,10 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "zwrt",
-      "type": 0,
-      "url": "https://github.com/zwrt/IPTV/blob/Files/Adult.m3u",
-      "ua": "okhttp/3.15"
-    },
-    {
       "name": "自动更新",
       "type": 0,
       "url": "https://z.szyyds.cn/iptv",
       "playerType": 2
-    },
-    {
-      "name": "夜空1",
-      "type": 0,
-      "url": "https://pan.29o.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt"
     },
     {
       "name": "全球",
@@ -324,11 +326,9 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "x315601",
+      "name": "zwrt",
       "type": 0,
-      "url": "http://x315601.serv00.net/10.php",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/?ch={name}&date={date}",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/logo/{name}.png",
+      "url": "https://github.com/zwrt/IPTV/blob/Files/Adult.m3u",
       "ua": "okhttp/3.15"
     },
     {

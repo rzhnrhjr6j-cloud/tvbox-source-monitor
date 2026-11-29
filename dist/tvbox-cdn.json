@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-11-28T02:37:10Z",
+  "generated_at": "2026-11-29T01:10:43Z",
   "urls": [
     {
       "name": "玉兔（16站）",
@@ -27,19 +27,11 @@
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/a2637c5b6b987583.json"
     },
     {
-      "name": "豆了（161站）",
+      "name": "豆了（162站）",
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/745561a3739c9b0c.json"
     },
     {
-      "name": "豆瓣 #2（54站）",
-      "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/61f7b4d715f5be1d.json"
-    },
-    {
-      "name": "豆瓣 #1（91站）",
-      "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/4289ac700ceae4ac.json"
-    },
-    {
-      "name": "豆瓣 #3（23站）",
+      "name": "豆瓣（23站）",
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/b9c97ff3dac729ba.json"
     },
     {

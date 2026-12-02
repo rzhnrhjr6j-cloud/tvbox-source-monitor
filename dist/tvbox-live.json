@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-01T09:24:40Z",
+  "generated_at": "2026-12-02T16:06:15Z",
   "lives": [
     {
       "name": "合并直播 · 央视卫视地方（推荐）",
@@ -90,17 +90,19 @@
       "url": "https://52xiaobai.cn/ceshi/zb.php"
     },
     {
-      "name": "crzb",
+      "name": "x315601",
       "type": 0,
-      "url": "http://bwind.fr.to/m3u/crzb.txt",
+      "url": "http://x315601.serv00.net/10.php",
       "epg": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/?ch={name}&date={date}",
       "logo": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/logo/{name}.png",
       "ua": "okhttp/3.15"
     },
     {
-      "name": "zwrt",
+      "name": "crzb",
       "type": 0,
-      "url": "https://github.com/zwrt/IPTV/blob/Files/Adult.m3u",
+      "url": "http://bwind.fr.to/m3u/crzb.txt",
+      "epg": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/?ch={name}&date={date}",
+      "logo": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/logo/{name}.png",
       "ua": "okhttp/3.15"
     },
     {
@@ -324,11 +326,9 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "x315601",
+      "name": "zwrt",
       "type": 0,
-      "url": "http://x315601.serv00.net/10.php",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/?ch={name}&date={date}",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/logo/{name}.png",
+      "url": "https://github.com/zwrt/IPTV/blob/Files/Adult.m3u",
       "ua": "okhttp/3.15"
     },
     {

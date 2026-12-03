@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-02T16:06:15Z",
+  "generated_at": "2026-12-03T20:33:06Z",
   "lives": [
     {
       "name": "合并直播 · 央视卫视地方（推荐）",
@@ -8,24 +8,9 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/live.m3u"
     },
     {
-      "name": "没4K",
-      "type": 0,
-      "url": "https://mpimg.cn/text.php?hash=7265d70b6834cefbddb61bcc2d9c99db"
-    },
-    {
       "name": "经典电视剧",
       "type": 0,
       "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt"
-    },
-    {
-      "name": "夜空1",
-      "type": 0,
-      "url": "https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt"
-    },
-    {
-      "name": "很少",
-      "type": 0,
-      "url": "https://mpimg.cn/down.php/fa04b02ffac54ac877f5250d3d70e494.txt"
     },
     {
       "name": "yuan",
@@ -70,16 +55,6 @@
       "playerType": 2
     },
     {
-      "name": "夜空",
-      "type": 0,
-      "url": "https://pan.szfx.top/down.php/4f5dad27633e1293d7ef2317ee9c801e.txt"
-    },
-    {
-      "name": "划了",
-      "type": 0,
-      "url": "https://pan.szfx.top/down.php/dcb0cc6a6935b5e62b2659eba6718471.txt"
-    },
-    {
       "name": "风云试看",
       "type": 0,
       "url": "http://iptv.4666888.xyz/FYTV.txt"
@@ -88,14 +63,6 @@
       "name": "尘墨",
       "type": 0,
       "url": "https://52xiaobai.cn/ceshi/zb.php"
-    },
-    {
-      "name": "x315601",
-      "type": 0,
-      "url": "http://x315601.serv00.net/10.php",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/?ch={name}&date={date}",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/logo/{name}.png",
-      "ua": "okhttp/3.15"
     },
     {
       "name": "crzb",
@@ -110,11 +77,6 @@
       "type": 0,
       "url": "https://z.szyyds.cn/iptv",
       "playerType": 2
-    },
-    {
-      "name": "全球",
-      "type": 0,
-      "url": "http://xingioe.top/down.php/82d0754d79de3be03e9b63e4d2d96818.jpg"
     },
     {
       "name": "直播",
@@ -278,6 +240,14 @@
       "ua": "okhttp/3.15"
     },
     {
+      "name": "全球",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fish2018/lib/main/txt/全球.txt",
+      "epg": "http://127.0.0.1:10079/p/0/proxy/http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png",
+      "ua": "okhttp/3.15"
+    },
+    {
       "name": "无敌",
       "type": 0,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fish2018/lib/main/txt/无敌.m3u",
@@ -323,6 +293,14 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fish2018/lib/main/txt/美腿丝袜.txt",
       "epg": "http://127.0.0.1:10079/p/0/proxy/http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "x315601",
+      "type": 0,
+      "url": "http://x315601.serv00.net/10.php",
+      "epg": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/?ch={name}&date={date}",
+      "logo": "http://127.0.0.1:10079/p/0/proxy/http://content.stream-link.org/epg/guide.xml/logo/{name}.png",
       "ua": "okhttp/3.15"
     },
     {

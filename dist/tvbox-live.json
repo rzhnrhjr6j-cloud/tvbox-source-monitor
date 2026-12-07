@@ -1,16 +1,11 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-06T01:36:27Z",
+  "generated_at": "2026-12-07T01:52:37Z",
   "lives": [
     {
       "name": "合并直播 · 央视卫视地方（推荐）",
       "type": 1,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/live.m3u"
-    },
-    {
-      "name": "经典电视剧",
-      "type": 0,
-      "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt"
     },
     {
       "name": "yuan",
@@ -53,6 +48,11 @@
       "type": 0,
       "url": "https://szyyds.cn/tv/live/yy.txt",
       "playerType": 2
+    },
+    {
+      "name": "经典电视剧",
+      "type": 0,
+      "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt"
     },
     {
       "name": "风云试看",

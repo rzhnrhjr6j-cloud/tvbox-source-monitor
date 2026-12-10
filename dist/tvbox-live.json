@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-09T04:41:35Z",
+  "generated_at": "2026-12-10T08:50:35Z",
   "lives": [
     {
       "name": "合并直播 · 央视卫视地方（推荐）",
@@ -11,11 +11,6 @@
       "name": "经典电视剧",
       "type": 0,
       "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt"
-    },
-    {
-      "name": "yuan",
-      "type": 0,
-      "url": "http://wangziduoqing.com/yuan/zb.txt"
     },
     {
       "name": "应该能看",
@@ -53,6 +48,11 @@
       "type": 0,
       "url": "https://szyyds.cn/tv/live/yy.txt",
       "playerType": 2
+    },
+    {
+      "name": "yuan",
+      "type": 0,
+      "url": "http://wangziduoqing.com/yuan/zb.txt"
     },
     {
       "name": "尘墨",

@@ -1,13 +1,13 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-11-04T00:31:29Z",
+  "generated_at": "2026-12-13T08:30:04Z",
   "urls": [
     {
       "name": "玉兔（16站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/3e3a721544a21798.json"
     },
     {
-      "name": "精东（23站）",
+      "name": "精东（24站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/e5e22b7e79834be5.json"
     },
     {
@@ -19,16 +19,8 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/b3263164e0d31c99.json"
     },
     {
-      "name": "X细胞资源（2站）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/f831756121e75819.json"
-    },
-    {
-      "name": "Q群807916734（156站）",
+      "name": "豆了（153站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/745561a3739c9b0c.json"
-    },
-    {
-      "name": "首页｜热播（52站）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/75baea90f10f4c7e.json"
     }
   ]
 }

@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-13T08:30:04Z",
-  "build_id": "20261213-083004",
+  "generated_at": "2026-12-14T09:00:53Z",
+  "build_id": "20261214-090053",
   "summary": {
     "sources": {
-      "active": 667,
-      "degraded": 4,
-      "failed": 106
+      "active": 670,
+      "failed": 107
     },
     "output_items": 5,
     "tiers": {
@@ -14,7 +13,7 @@
       "experimental": 0
     },
     "checks": {
-      "drop_ratio": 0.4444,
+      "drop_ratio": 0.0,
       "items": 5,
       "min_sources": 2,
       "max_drop_ratio": 1.0
@@ -22,30 +21,30 @@
   },
   "regions": {
     "CN": {
-      "checks": 2849,
-      "successes": 2668,
-      "availability_percent": 93.65
+      "checks": 3564,
+      "successes": 3341,
+      "availability_percent": 93.74
     }
   },
   "last_build": {
-    "build_id": "20261213-083004",
-    "generated_at": "2026-12-13T08:30:04Z",
+    "build_id": "20261214-090053",
+    "generated_at": "2026-12-14T09:00:53Z",
     "git_sha": "",
-    "active": 667,
-    "degraded": 4,
-    "failed": 106,
+    "active": 670,
+    "degraded": 0,
+    "failed": 107,
     "new": 0,
     "recovered": 0,
-    "removed": 4
+    "removed": 0
   },
   "last_alert": {
     "kind": "source_failed",
-    "source_id": "4a28b5cde808fa8c58c32b0092cd4adc16de0a77cf4a85d4f88f0d941e62c60c",
+    "source_id": "6adde62ba892247bd45acdb2e387c65b61cb4fe97fcb0327967f3991cc5277b3",
     "region": "CN",
-    "title": "[ALERT] Source failed / moyu.json",
-    "created_at": "2026-12-13T08:29:26Z",
+    "title": "[ALERT] Source failed / fun.json",
+    "created_at": "2026-12-14T09:00:15Z",
     "resolved_at": null,
-    "severity": "warning",
+    "severity": "critical",
     "channels": []
   },
   "sources": [
@@ -65,12 +64,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 161.14285714285714,
-      "last_success_at": "2026-12-13T08:26:53Z",
+      "avg_response_ms": 160.94736842105263,
+      "last_success_at": "2026-12-14T08:58:10Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-13T08:26:53Z",
+      "last_check_at": "2026-12-14T08:58:10Z",
       "consecutive_failure": 0,
-      "consecutive_success": 285,
+      "consecutive_success": 288,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -96,12 +95,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 97.42857142857143,
-      "last_success_at": "2026-12-13T08:26:47Z",
+      "avg_response_ms": 98.63157894736842,
+      "last_success_at": "2026-12-14T08:57:59Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-13T08:26:47Z",
+      "last_check_at": "2026-12-14T08:57:59Z",
       "consecutive_failure": 0,
-      "consecutive_success": 335,
+      "consecutive_success": 338,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -127,12 +126,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 127.0952380952381,
-      "last_success_at": "2026-12-13T08:26:53Z",
+      "avg_response_ms": 126.57894736842105,
+      "last_success_at": "2026-12-14T08:58:03Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-13T08:26:53Z",
+      "last_check_at": "2026-12-14T08:58:03Z",
       "consecutive_failure": 0,
-      "consecutive_success": 285,
+      "consecutive_success": 288,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -158,12 +157,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 116.14285714285714,
-      "last_success_at": "2026-12-13T08:26:54Z",
+      "avg_response_ms": 114.05263157894737,
+      "last_success_at": "2026-12-14T08:58:06Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-13T08:26:54Z",
+      "last_check_at": "2026-12-14T08:58:06Z",
       "consecutive_failure": 0,
-      "consecutive_success": 285,
+      "consecutive_success": 288,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -180,21 +179,21 @@
       "type": "single",
       "status": "active",
       "tier": "primary",
-      "score": 58.434,
-      "stability_score": 99.558,
+      "score": 58.431,
+      "stability_score": 99.541,
       "search_score": 0.0,
       "playback_score": 0.0,
       "latency_score": 85.0,
       "regional_score": 50.0,
       "freshness_score": 100.0,
       "availability_7d": 100.0,
-      "availability_30d": 99.115,
-      "avg_response_ms": 642.5238095238095,
-      "last_success_at": "2026-12-13T08:27:37Z",
+      "availability_30d": 99.083,
+      "avg_response_ms": 691.8947368421053,
+      "last_success_at": "2026-12-14T08:58:47Z",
       "last_failure_at": "2026-11-26T14:31:11Z",
-      "last_check_at": "2026-12-13T08:27:37Z",
+      "last_check_at": "2026-12-14T08:58:47Z",
       "consecutive_failure": 0,
-      "consecutive_success": 52,
+      "consecutive_success": 55,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"

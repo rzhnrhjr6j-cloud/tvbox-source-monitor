@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-15T15:01:47Z",
-  "build_id": "20261215-150147",
+  "generated_at": "2026-12-16T09:13:17Z",
+  "build_id": "20261216-091317",
   "summary": {
     "sources": {
-      "active": 670,
-      "failed": 106,
+      "active": 668,
+      "degraded": 3,
+      "failed": 105,
       "recovering": 1
     },
     "output_items": 5,
@@ -22,28 +23,28 @@
   },
   "regions": {
     "CN": {
-      "checks": 2849,
+      "checks": 2840,
       "successes": 2677,
-      "availability_percent": 93.96
+      "availability_percent": 94.26
     }
   },
   "last_build": {
-    "build_id": "20261215-150147",
-    "generated_at": "2026-12-15T15:01:47Z",
+    "build_id": "20261216-091317",
+    "generated_at": "2026-12-16T09:13:17Z",
     "git_sha": "",
-    "active": 670,
-    "degraded": 0,
-    "failed": 106,
+    "active": 668,
+    "degraded": 3,
+    "failed": 105,
     "new": 0,
     "recovered": 0,
     "removed": 0
   },
   "last_alert": {
     "kind": "source_failed",
-    "source_id": "041940210f5de399550b8d1ce6dbe08620981ff61de998fdaaba262760f0d168",
-    "region": "",
-    "title": "[ALERT] Source failed / yuanwangokk-api",
-    "created_at": "2026-12-15T15:00:59Z",
+    "source_id": "6adde62ba892247bd45acdb2e387c65b61cb4fe97fcb0327967f3991cc5277b3",
+    "region": "CN",
+    "title": "[ALERT] Source failed / fun.json",
+    "created_at": "2026-12-16T09:12:48Z",
     "resolved_at": null,
     "severity": "critical",
     "channels": []
@@ -65,12 +66,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 162.94444444444446,
-      "last_success_at": "2026-12-15T14:58:34Z",
+      "avg_response_ms": 162.61111111111111,
+      "last_success_at": "2026-12-16T09:10:59Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-15T14:58:34Z",
+      "last_check_at": "2026-12-16T09:10:59Z",
       "consecutive_failure": 0,
-      "consecutive_success": 290,
+      "consecutive_success": 293,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -96,12 +97,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 90.94444444444444,
-      "last_success_at": "2026-12-15T14:58:30Z",
+      "avg_response_ms": 85.44444444444444,
+      "last_success_at": "2026-12-16T09:10:56Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-15T14:58:30Z",
+      "last_check_at": "2026-12-16T09:10:56Z",
       "consecutive_failure": 0,
-      "consecutive_success": 340,
+      "consecutive_success": 343,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -127,12 +128,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 125.44444444444444,
-      "last_success_at": "2026-12-15T14:58:41Z",
+      "avg_response_ms": 115.72222222222223,
+      "last_success_at": "2026-12-16T09:11:02Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-15T14:58:41Z",
+      "last_check_at": "2026-12-16T09:11:02Z",
       "consecutive_failure": 0,
-      "consecutive_success": 290,
+      "consecutive_success": 293,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -158,12 +159,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 115.11111111111111,
-      "last_success_at": "2026-12-15T14:58:32Z",
+      "avg_response_ms": 104.94444444444444,
+      "last_success_at": "2026-12-16T09:10:59Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-15T14:58:32Z",
+      "last_check_at": "2026-12-16T09:10:59Z",
       "consecutive_failure": 0,
-      "consecutive_success": 290,
+      "consecutive_success": 293,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -180,21 +181,21 @@
       "type": "single",
       "status": "active",
       "tier": "primary",
-      "score": 58.429,
-      "stability_score": 99.524,
+      "score": 58.427,
+      "stability_score": 99.514,
       "search_score": 0.0,
       "playback_score": 0.0,
       "latency_score": 85.0,
       "regional_score": 50.0,
       "freshness_score": 100.0,
       "availability_7d": 100.0,
-      "availability_30d": 99.048,
-      "avg_response_ms": 691.7222222222222,
-      "last_success_at": "2026-12-15T14:59:34Z",
+      "availability_30d": 99.029,
+      "avg_response_ms": 748.5555555555555,
+      "last_success_at": "2026-12-16T09:11:39Z",
       "last_failure_at": "2026-11-26T14:31:11Z",
-      "last_check_at": "2026-12-15T14:59:34Z",
+      "last_check_at": "2026-12-16T09:11:39Z",
       "consecutive_failure": 0,
-      "consecutive_success": 57,
+      "consecutive_success": 60,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"

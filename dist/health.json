@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-17T23:29:18Z",
-  "build_id": "20261217-232918",
+  "generated_at": "2026-12-18T23:29:32Z",
+  "build_id": "20261218-232932",
   "summary": {
     "sources": {
-      "active": 668,
-      "degraded": 5,
+      "active": 672,
+      "degraded": 2,
       "failed": 106
     },
-    "output_items": 7,
+    "output_items": 5,
     "tiers": {
       "primary": 5,
-      "backup": 2,
+      "backup": 0,
       "experimental": 0
     },
     "checks": {
-      "drop_ratio": -0.4,
-      "items": 7,
+      "drop_ratio": 0.2857,
+      "items": 5,
       "min_sources": 2,
       "max_drop_ratio": 1.0
     }
   },
   "regions": {
     "CN": {
-      "checks": 7109,
-      "successes": 6680,
-      "availability_percent": 93.97
+      "checks": 8538,
+      "successes": 8033,
+      "availability_percent": 94.09
     }
   },
   "last_build": {
-    "build_id": "20261217-232918",
-    "generated_at": "2026-12-17T23:29:18Z",
+    "build_id": "20261218-232932",
+    "generated_at": "2026-12-18T23:29:32Z",
     "git_sha": "",
-    "active": 668,
-    "degraded": 5,
+    "active": 672,
+    "degraded": 2,
     "failed": 106,
-    "new": 2,
+    "new": 0,
     "recovered": 0,
-    "removed": 0
+    "removed": 2
   },
   "last_alert": {
     "kind": "source_recovered",
-    "source_id": "1cb1bfdf5195d634d0db5a083fc41c5adecf5a2ffe3053a616a3dff94bb0136d",
+    "source_id": "dad6c0ed6b42c225be18f1bc24314c0b83a5f00d68e5a558a730fa234d09005d",
     "region": "",
     "title": "[RECOVERED] Source recovered / fun.json",
-    "created_at": "2026-12-17T23:28:47Z",
+    "created_at": "2026-12-18T23:28:58Z",
     "resolved_at": null,
     "severity": "info",
     "channels": []
@@ -65,12 +65,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 171.3913043478261,
-      "last_success_at": "2026-12-17T23:25:57Z",
+      "avg_response_ms": 178.24,
+      "last_success_at": "2026-12-18T23:27:15Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-17T23:25:57Z",
+      "last_check_at": "2026-12-18T23:27:15Z",
       "consecutive_failure": 0,
-      "consecutive_success": 301,
+      "consecutive_success": 306,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -96,12 +96,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 94.91304347826087,
-      "last_success_at": "2026-12-17T23:25:53Z",
+      "avg_response_ms": 100.64,
+      "last_success_at": "2026-12-18T23:27:00Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-17T23:25:53Z",
+      "last_check_at": "2026-12-18T23:27:00Z",
       "consecutive_failure": 0,
-      "consecutive_success": 351,
+      "consecutive_success": 356,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -127,12 +127,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 115.47826086956522,
-      "last_success_at": "2026-12-17T23:25:53Z",
+      "avg_response_ms": 120.72,
+      "last_success_at": "2026-12-18T23:27:03Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-17T23:25:53Z",
+      "last_check_at": "2026-12-18T23:27:03Z",
       "consecutive_failure": 0,
-      "consecutive_success": 301,
+      "consecutive_success": 306,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -158,12 +158,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 129.08695652173913,
-      "last_success_at": "2026-12-17T23:25:53Z",
+      "avg_response_ms": 135.2,
+      "last_success_at": "2026-12-18T23:27:03Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-17T23:25:53Z",
+      "last_check_at": "2026-12-18T23:27:03Z",
       "consecutive_failure": 0,
-      "consecutive_success": 301,
+      "consecutive_success": 306,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -180,21 +180,21 @@
       "type": "single",
       "status": "active",
       "tier": "primary",
-      "score": 58.431,
-      "stability_score": 99.537,
+      "score": 56.931,
+      "stability_score": 99.541,
       "search_score": 0.0,
       "playback_score": 0.0,
-      "latency_score": 85.0,
+      "latency_score": 70.0,
       "regional_score": 50.0,
       "freshness_score": 100.0,
       "availability_7d": 100.0,
-      "availability_30d": 99.074,
-      "avg_response_ms": 751.1304347826087,
-      "last_success_at": "2026-12-17T23:26:59Z",
+      "availability_30d": 99.083,
+      "avg_response_ms": 823.08,
+      "last_success_at": "2026-12-18T23:27:47Z",
       "last_failure_at": "2026-11-26T14:31:11Z",
-      "last_check_at": "2026-12-17T23:26:59Z",
+      "last_check_at": "2026-12-18T23:27:47Z",
       "consecutive_failure": 0,
-      "consecutive_success": 68,
+      "consecutive_success": 73,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -203,68 +203,6 @@
       "whitelisted": true,
       "error_code": "SEARCH_NO_JSON",
       "error_stage": "L3_search"
-    },
-    {
-      "id": "61f7b4d715f5be1d62d4e58e464331e0e320349b082c70e595d5e56530da3676",
-      "name": "qdyd1.json",
-      "url": "https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/jaychouqq/qdyd1.json",
-      "type": "single",
-      "status": "active",
-      "tier": "backup",
-      "score": 76.739,
-      "stability_score": 100.0,
-      "search_score": 100.0,
-      "playback_score": 8.696,
-      "latency_score": 100.0,
-      "regional_score": 50.0,
-      "freshness_score": 100.0,
-      "availability_7d": 100.0,
-      "availability_30d": 100.0,
-      "avg_response_ms": 106.26086956521739,
-      "last_success_at": "2026-12-17T23:25:55Z",
-      "last_failure_at": null,
-      "last_check_at": "2026-12-17T23:25:55Z",
-      "consecutive_failure": 0,
-      "consecutive_success": 270,
-      "global_status": "UNKNOWN",
-      "regions_ok": [
-        "CN"
-      ],
-      "regions_failed": [],
-      "whitelisted": false,
-      "error_code": null,
-      "error_stage": ""
-    },
-    {
-      "id": "4289ac700ceae4ac6f64b95858d330d39882e639d81048248b3ad3aeafe55146",
-      "name": "qdyd2.json",
-      "url": "https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/jaychouqq/qdyd2.json",
-      "type": "single",
-      "status": "active",
-      "tier": "backup",
-      "score": 76.739,
-      "stability_score": 100.0,
-      "search_score": 100.0,
-      "playback_score": 8.696,
-      "latency_score": 100.0,
-      "regional_score": 50.0,
-      "freshness_score": 100.0,
-      "availability_7d": 100.0,
-      "availability_30d": 100.0,
-      "avg_response_ms": 128.69565217391303,
-      "last_success_at": "2026-12-17T23:25:55Z",
-      "last_failure_at": null,
-      "last_check_at": "2026-12-17T23:25:55Z",
-      "consecutive_failure": 0,
-      "consecutive_success": 100,
-      "global_status": "UNKNOWN",
-      "regions_ok": [
-        "CN"
-      ],
-      "regions_failed": [],
-      "whitelisted": false,
-      "error_code": null,
-      "error_stage": ""
     }
   ]
 }

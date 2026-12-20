@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-19T22:55:32Z",
+  "generated_at": "2026-12-20T23:14:13Z",
   "urls": [
     {
       "name": "玉兔（16站）",
@@ -21,14 +21,6 @@
     {
       "name": "豆了（155站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/745561a3739c9b0c.json"
-    },
-    {
-      "name": "豆瓣（54站）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/61f7b4d715f5be1d.json"
-    },
-    {
-      "name": "豆瓣剧集（96站）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/4289ac700ceae4ac.json"
     }
   ]
 }

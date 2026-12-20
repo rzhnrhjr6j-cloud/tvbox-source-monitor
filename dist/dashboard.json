@@ -1,25 +1,24 @@
 {
-  "generated_at": "2026-12-19T22:55:32Z",
-  "build_id": "20261219-225532",
+  "generated_at": "2026-12-20T23:14:13Z",
+  "build_id": "20261220-231413",
   "summary": {
     "sources": {
-      "active": 673,
-      "degraded": 1,
-      "failed": 106
+      "active": 671,
+      "failed": 109
     },
     "candidates": 0,
     "tiers": {
       "primary": 5,
-      "backup": 2,
+      "backup": 0,
       "experimental": 0
     },
-    "output_items": 7
+    "output_items": 5
   },
   "regions": {
     "CN": {
-      "checks": 7831,
-      "successes": 7381,
-      "availability_percent": 94.25
+      "checks": 8544,
+      "successes": 8052,
+      "availability_percent": 94.24
     }
   },
   "sources": [
@@ -34,13 +33,13 @@
       "stability_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "last_success_at": "2026-12-19T22:52:59Z",
+      "last_success_at": "2026-12-20T23:11:29Z",
       "last_failure_at": null,
       "regions_ok": [
         "CN"
       ],
       "regions_failed": [],
-      "avg_response_ms": 176.55172413793105,
+      "avg_response_ms": 177.8181818181818,
       "consecutive_failure": 0,
       "whitelisted": true
     },
@@ -55,13 +54,13 @@
       "stability_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "last_success_at": "2026-12-19T22:52:56Z",
+      "last_success_at": "2026-12-20T23:11:17Z",
       "last_failure_at": null,
       "regions_ok": [
         "CN"
       ],
       "regions_failed": [],
-      "avg_response_ms": 113.51724137931035,
+      "avg_response_ms": 121.96969696969697,
       "consecutive_failure": 0,
       "whitelisted": true
     },
@@ -76,13 +75,13 @@
       "stability_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "last_success_at": "2026-12-19T22:52:59Z",
+      "last_success_at": "2026-12-20T23:11:19Z",
       "last_failure_at": null,
       "regions_ok": [
         "CN"
       ],
       "regions_failed": [],
-      "avg_response_ms": 133.31034482758622,
+      "avg_response_ms": 143.0,
       "consecutive_failure": 0,
       "whitelisted": false
     },
@@ -97,13 +96,13 @@
       "stability_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "last_success_at": "2026-12-19T22:52:59Z",
+      "last_success_at": "2026-12-20T23:11:19Z",
       "last_failure_at": null,
       "regions_ok": [
         "CN"
       ],
       "regions_failed": [],
-      "avg_response_ms": 144.79310344827587,
+      "avg_response_ms": 154.15151515151516,
       "consecutive_failure": 0,
       "whitelisted": false
     },
@@ -114,61 +113,19 @@
       "status": "active",
       "tier": "primary",
       "type": "single",
-      "score": 56.932,
-      "stability_score": 99.549,
+      "score": 58.434,
+      "stability_score": 99.558,
       "availability_7d": 100.0,
-      "availability_30d": 99.099,
-      "last_success_at": "2026-12-19T22:53:53Z",
+      "availability_30d": 99.115,
+      "last_success_at": "2026-12-20T23:11:57Z",
       "last_failure_at": "2026-11-26T14:31:11Z",
       "regions_ok": [
         "CN"
       ],
       "regions_failed": [],
-      "avg_response_ms": 828.551724137931,
+      "avg_response_ms": 798.8484848484849,
       "consecutive_failure": 0,
       "whitelisted": true
-    },
-    {
-      "id": "61f7b4d715f5be1d62d4e58e464331e0e320349b082c70e595d5e56530da3676",
-      "name": "qdyd1.json",
-      "url": "https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/jaychouqq/qdyd1.json",
-      "status": "active",
-      "tier": "backup",
-      "type": "single",
-      "score": 77.069,
-      "stability_score": 100.0,
-      "availability_7d": 100.0,
-      "availability_30d": 100.0,
-      "last_success_at": "2026-12-19T22:53:02Z",
-      "last_failure_at": null,
-      "regions_ok": [
-        "CN"
-      ],
-      "regions_failed": [],
-      "avg_response_ms": 105.82758620689656,
-      "consecutive_failure": 0,
-      "whitelisted": false
-    },
-    {
-      "id": "4289ac700ceae4ac6f64b95858d330d39882e639d81048248b3ad3aeafe55146",
-      "name": "qdyd2.json",
-      "url": "https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/jaychouqq/qdyd2.json",
-      "status": "active",
-      "tier": "backup",
-      "type": "single",
-      "score": 77.069,
-      "stability_score": 100.0,
-      "availability_7d": 100.0,
-      "availability_30d": 100.0,
-      "last_success_at": "2026-12-19T22:53:02Z",
-      "last_failure_at": null,
-      "regions_ok": [
-        "CN"
-      ],
-      "regions_failed": [],
-      "avg_response_ms": 115.89655172413794,
-      "consecutive_failure": 0,
-      "whitelisted": false
     }
   ],
   "alerts": [
@@ -177,9 +134,9 @@
       "source_id": "f07e281330f50e947f2a866b9cdd6d02cb51cd7f23c72565345fe8ba9abb902c",
       "region": "CN",
       "title": "[ALERT] Source failed / pg.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
-      "severity": "warning",
+      "severity": "critical",
       "channels": []
     },
     {
@@ -187,7 +144,7 @@
       "source_id": "cbb99b26090e1c9b8d13561cff0e3049e0ae45db8a8d2fb770ed3beb65e63d2a",
       "region": "CN",
       "title": "[ALERT] Source failed / alantang1977_api",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -197,7 +154,7 @@
       "source_id": "167242b91eaa696a818d6a402cb249566f444c8fa71229d9094104f82cfc8301",
       "region": "CN",
       "title": "[ALERT] Source failed / alantang1977_py",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -207,7 +164,7 @@
       "source_id": "926efc9d9abb8f811380b54e2e68990e9497a2f31d1513e9072235e8661f429f",
       "region": "CN",
       "title": "[ALERT] Source failed / mcp2016_鹏九",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -217,7 +174,7 @@
       "source_id": "6adde62ba892247bd45acdb2e387c65b61cb4fe97fcb0327967f3991cc5277b3",
       "region": "CN",
       "title": "[ALERT] Source failed / fun.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -227,7 +184,7 @@
       "source_id": "6ce3cc3264da09a5515f025af13616b76d13743cdc62200079dbdff20fadf89e",
       "region": "CN",
       "title": "[ALERT] Source failed / subscriptions.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -237,7 +194,7 @@
       "source_id": "58444bddfcbbf281497d1c2095d0951844caa46ed6adc5f1c1bd911f8a04a53d",
       "region": "CN",
       "title": "[ALERT] Source failed / 18.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -247,7 +204,7 @@
       "source_id": "ac493d7ea4758fb1c45ee5b1b529f01e58430310979a410c7496fce9f00ef7ad",
       "region": "CN",
       "title": "[ALERT] Source failed / lmw_new.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -257,7 +214,7 @@
       "source_id": "d0fe4d242a9f22734e77beb3fec12d87fad15823286402025be39062d2da9a3e",
       "region": "",
       "title": "[ALERT] Source failed / dc.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -267,7 +224,7 @@
       "source_id": "d2cb8344451331f3c5bdf090478c8491b77f2a276a33bb4fd045d546cb33435f",
       "region": "",
       "title": "[ALERT] Source failed / lmw.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -277,7 +234,7 @@
       "source_id": "c41f060078422e323b38a9681c932867250841a23306b213d8057b2fe6af5ab4",
       "region": "",
       "title": "[ALERT] Source failed / source.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -287,7 +244,7 @@
       "source_id": "80f64d31b1b86ce0a0e2fe6d0cc64e3b1b3d5878548cf914657677f949443745",
       "region": "",
       "title": "[ALERT] Source failed / sources.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -297,7 +254,7 @@
       "source_id": "ecbd7d7164f5ecefaa88d69c027b6f522006a6622cc939566cea10e5721e8284",
       "region": "",
       "title": "[ALERT] Source failed / tvbox.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -307,7 +264,7 @@
       "source_id": "d066cf5bc06932062a5c3b8898ed72221d37596a962d8f913b23430c23721420",
       "region": "",
       "title": "[ALERT] Source failed / urls.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -317,7 +274,7 @@
       "source_id": "70b074fd82d6ac374b9701aa136b837850ef87f08561318d79741e99ed8f6998",
       "region": "",
       "title": "[ALERT] Source failed / feimaolive.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -327,7 +284,7 @@
       "source_id": "710cbe03d44e8d55d616a39c8792a265ca5807ecc446b53740920cc6a2505208",
       "region": "",
       "title": "[ALERT] Source failed / live2mv_data.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -337,7 +294,7 @@
       "source_id": "a28262a5a12a8318fba261ceb4ddbe0f43445385971a202ea07a5e0d84ac630f",
       "region": "CN",
       "title": "[ALERT] Source failed / KTogithub",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -347,7 +304,7 @@
       "source_id": "b8853ed204c290e7dd9663383c654c5ec1b6cf4bdcfc1e49009a6b0760c19aea",
       "region": "CN",
       "title": "[ALERT] Source failed / tvbox.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -357,7 +314,7 @@
       "source_id": "f7bb5a2012769f14ed4b997a26bc6868d8bcf7697d0aebe9f51efbf29b0cbbcf",
       "region": "CN",
       "title": "[ALERT] Source failed / tvbox.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -367,7 +324,7 @@
       "source_id": "560f7a888626cb5c941c8266b98ebfd9df58011516aab5d2a33f39f7a23df394",
       "region": "CN",
       "title": "[ALERT] Source failed / tvbox.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -377,7 +334,7 @@
       "source_id": "9e40e06ca7f3d18b6dbf0d89e217879c24e3e4c3a32c270ca2c847e6184ea1cd",
       "region": "CN",
       "title": "[ALERT] Source failed / fun.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -387,7 +344,7 @@
       "source_id": "d84af416dc59f7c460e5246e00675a04d349c4b19de39b7544bdba83f92042f0",
       "region": "CN",
       "title": "[ALERT] Source failed / guanfang.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -397,7 +354,7 @@
       "source_id": "a71a246b1f513e35360de3afa12cd3690ff20108637d4d894fa7e3e94519a871",
       "region": "CN",
       "title": "[ALERT] Source failed / 18cn.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -407,7 +364,7 @@
       "source_id": "905e558cffc8ba0f936740a8d8607164a566d4a02982b2bf07b58ffd8f44499c",
       "region": "CN",
       "title": "[ALERT] Source failed / r18.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -417,7 +374,7 @@
       "source_id": "c55a13f9172ee405d3df6fcec0a166742f3947cfeb9d371cca50d77d6649eb0d",
       "region": "CN",
       "title": "[ALERT] Source failed / 18cn.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -427,7 +384,7 @@
       "source_id": "ff502f7ff904b67338de3de21b044ed523950493001a1b9eb24a23ff7c7125b2",
       "region": "CN",
       "title": "[ALERT] Source failed / R18.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -437,7 +394,7 @@
       "source_id": "719649e4735b0e873767476a561e9fe492475e1eca0752ff78962d7c5d734fec",
       "region": "CN",
       "title": "[ALERT] Source failed / 🐱嗷呜",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -447,7 +404,7 @@
       "source_id": "faa07983f167c48902c84e41dcdec8543eb7c27c34d2ab215bb00c2677979df4",
       "region": "CN",
       "title": "[ALERT] Source failed / tvbox.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -457,7 +414,7 @@
       "source_id": "5b005ad6c64f65d3e2e453ca6e2776cae92ea422323c5d4eb1c065edd462fbd1",
       "region": "CN",
       "title": "[ALERT] Source failed / tvbox.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -467,7 +424,7 @@
       "source_id": "b3edb508d62abea6e12ac85955a7487d18fdcf7c534e9200e34631ab8372b757",
       "region": "CN",
       "title": "[ALERT] Source failed / 😹玄珠",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -477,7 +434,7 @@
       "source_id": "96b6a8e6ce34cf7b179f0c31755369579e85b92381ec94c26a23f91b4371ef76",
       "region": "CN",
       "title": "[ALERT] Source failed / kpkuang_看片狂人.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -487,7 +444,7 @@
       "source_id": "d3a5a0d751ed22dbb9578bb36c4d069ead097c1145bf27d74498034a1edb0ced",
       "region": "CN",
       "title": "[ALERT] Source failed / tvbox.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -497,7 +454,7 @@
       "source_id": "023989f57ab52a7dce60fba192eda111dd2d10bebc2b9adae312bbe1337fb89a",
       "region": "CN",
       "title": "[ALERT] Source failed / api.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -507,7 +464,7 @@
       "source_id": "2aef9a70884111af85009ba1e334029e7e5ca8365bb9baefc949ee5dfd854605",
       "region": "CN",
       "title": "[ALERT] Source failed / X4少儿频道.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -517,7 +474,7 @@
       "source_id": "6753274b9ed16e400af04c0c207a563d9f7ede75870994ebf83d311817f64116",
       "region": "CN",
       "title": "[ALERT] Source failed / X4更新专用接口.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -527,7 +484,7 @@
       "source_id": "f1f99d4ed9aa2439a077f094ecc6b2c3495059cc0e9839e07ded9d4820ffca41",
       "region": "CN",
       "title": "[ALERT] Source failed / X4菠菜园",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -537,7 +494,7 @@
       "source_id": "a9e3d3e834198e6dbfc39917ff0f112ce13502fc232b9d1de80f9ae4d85bf9da",
       "region": "CN",
       "title": "[ALERT] Source failed / lubin-X4pro",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -547,7 +504,7 @@
       "source_id": "50b8b7395c3444188aba5f51c60f79d8839b886c3398c1dd2f812dcf7207d841",
       "region": "CN",
       "title": "[ALERT] Source failed / 6.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -557,7 +514,7 @@
       "source_id": "9849d82ead1167466447549262ee91d98970e88ae86505c61179acd8d2bca659",
       "region": "CN",
       "title": "[ALERT] Source failed / A_18_1.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -567,7 +524,7 @@
       "source_id": "0b6e78ca3890a1382d789706bc125ab2ac8b26a6163ba8c5fe660fe523288b88",
       "region": "CN",
       "title": "[ALERT] Source failed / ok海豚常规882.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -577,7 +534,7 @@
       "source_id": "9ceafef01fcb2032642034ada1ff72d1f9fd60e8888a8bd1b6fb8d86cd478d32",
       "region": "CN",
       "title": "[ALERT] Source failed / bb.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -587,7 +544,7 @@
       "source_id": "88090513d47e3bbb803cbdd9093e4663d8b4dcf67fe7bda1fc3a20ab08b5589b",
       "region": "CN",
       "title": "[ALERT] Source failed / bb.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -597,7 +554,7 @@
       "source_id": "8f8f4b19f4816269e9a477276ff8289cb9a566787956d9c7edf8f87852022b03",
       "region": "CN",
       "title": "[ALERT] Source failed / lubin-jiduo",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -607,7 +564,7 @@
       "source_id": "60fffe616d1e993eef0ba2f3efd187609ea855cb0a4dbf74fa0f2d724a624884",
       "region": "CN",
       "title": "[ALERT] Source failed / lubin776-yuanwang18",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -617,7 +574,7 @@
       "source_id": "556d72d9e6ee799e69eed1f965fef24442243ec44716a7c59b5649e282d053fe",
       "region": "CN",
       "title": "[ALERT] Source failed / yt.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -627,7 +584,7 @@
       "source_id": "913416b9e132267c63299dce7059f40c386fb6fb982417676cf40507eea59c6f",
       "region": "CN",
       "title": "[ALERT] Source failed / yt.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -637,7 +594,7 @@
       "source_id": "53fa6a08a3fc2b4b0362b50a5348679da9b092dc14771b2996e3fb311b2b90fb",
       "region": "CN",
       "title": "[ALERT] Source failed / gua.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -647,7 +604,7 @@
       "source_id": "0754ebbc3f2938ba024e16b4b14a9bb0bfdd43756074b8f1f5e52e75960e12b0",
       "region": "CN",
       "title": "[ALERT] Source failed / fun.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -657,7 +614,7 @@
       "source_id": "dc9985d1e2a5dc2703f5584b3f4658cf1ca49c97f24debb44683be368b1f857b",
       "region": "CN",
       "title": "[ALERT] Source failed / api.json",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
@@ -667,13 +624,27 @@
       "source_id": "a638716507e8750976ede7fb3b0fe7b2363d61017f572e31cf6162b0a86d874e",
       "region": "",
       "title": "[ALERT] Source failed / 11451",
-      "created_at": "2026-12-19T22:55:03Z",
+      "created_at": "2026-12-20T23:13:13Z",
       "resolved_at": null,
       "severity": "critical",
       "channels": []
     }
   ],
   "build_history": [
+    {
+      "build_id": "20261219-225532",
+      "generated_at": "2026-12-19T22:55:32Z",
+      "published": true,
+      "fallback": false,
+      "items": 7,
+      "active": 673,
+      "degraded": 1,
+      "failed": 106,
+      "new": 2,
+      "recovered": 0,
+      "removed": 0,
+      "blocked_reason": ""
+    },
     {
       "build_id": "20261218-232932",
       "generated_at": "2026-12-18T23:29:32Z",
@@ -1078,20 +1049,6 @@
       "new": 0,
       "recovered": 0,
       "removed": 0,
-      "blocked_reason": ""
-    },
-    {
-      "build_id": "20261119-015230",
-      "generated_at": "2026-11-19T01:52:30Z",
-      "published": true,
-      "fallback": false,
-      "items": 9,
-      "active": 646,
-      "degraded": 4,
-      "failed": 92,
-      "new": 2,
-      "recovered": 0,
-      "removed": 2,
       "blocked_reason": ""
     }
   ],

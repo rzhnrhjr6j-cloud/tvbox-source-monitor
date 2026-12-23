@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-20T23:14:13Z",
+  "generated_at": "2026-12-23T00:17:24Z",
   "urls": [
     {
       "name": "玉兔（16站）",
@@ -19,7 +19,7 @@
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/b3263164e0d31c99.json"
     },
     {
-      "name": "豆了（155站）",
+      "name": "豆了（156站）",
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/745561a3739c9b0c.json"
     }
   ]

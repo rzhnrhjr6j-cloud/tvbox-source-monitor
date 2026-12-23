@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-20T23:14:13Z",
-  "build_id": "20261220-231413",
+  "generated_at": "2026-12-23T00:17:24Z",
+  "build_id": "20261223-001724",
   "summary": {
     "sources": {
-      "active": 671,
-      "failed": 109
+      "active": 672,
+      "degraded": 1,
+      "failed": 107
     },
     "output_items": 5,
     "tiers": {
@@ -13,7 +14,7 @@
       "experimental": 0
     },
     "checks": {
-      "drop_ratio": 0.2857,
+      "drop_ratio": 0.0,
       "items": 5,
       "min_sources": 2,
       "max_drop_ratio": 1.0
@@ -21,28 +22,28 @@
   },
   "regions": {
     "CN": {
-      "checks": 8544,
-      "successes": 8052,
-      "availability_percent": 94.24
+      "checks": 3557,
+      "successes": 3354,
+      "availability_percent": 94.29
     }
   },
   "last_build": {
-    "build_id": "20261220-231413",
-    "generated_at": "2026-12-20T23:14:13Z",
+    "build_id": "20261223-001724",
+    "generated_at": "2026-12-23T00:17:24Z",
     "git_sha": "",
-    "active": 671,
-    "degraded": 0,
-    "failed": 109,
+    "active": 672,
+    "degraded": 1,
+    "failed": 107,
     "new": 0,
     "recovered": 0,
-    "removed": 2
+    "removed": 0
   },
   "last_alert": {
     "kind": "source_failed",
     "source_id": "f07e281330f50e947f2a866b9cdd6d02cb51cd7f23c72565345fe8ba9abb902c",
     "region": "CN",
     "title": "[ALERT] Source failed / pg.json",
-    "created_at": "2026-12-20T23:13:13Z",
+    "created_at": "2026-12-23T00:16:51Z",
     "resolved_at": null,
     "severity": "critical",
     "channels": []
@@ -64,12 +65,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 177.8181818181818,
-      "last_success_at": "2026-12-20T23:11:29Z",
+      "avg_response_ms": 173.22222222222223,
+      "last_success_at": "2026-12-23T00:15:00Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-20T23:11:29Z",
+      "last_check_at": "2026-12-23T00:15:00Z",
       "consecutive_failure": 0,
-      "consecutive_success": 319,
+      "consecutive_success": 327,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -95,12 +96,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 121.96969696969697,
-      "last_success_at": "2026-12-20T23:11:17Z",
+      "avg_response_ms": 133.86111111111111,
+      "last_success_at": "2026-12-23T00:14:53Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-20T23:11:17Z",
+      "last_check_at": "2026-12-23T00:14:53Z",
       "consecutive_failure": 0,
-      "consecutive_success": 369,
+      "consecutive_success": 377,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -126,12 +127,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 143.0,
-      "last_success_at": "2026-12-20T23:11:19Z",
+      "avg_response_ms": 162.94444444444446,
+      "last_success_at": "2026-12-23T00:14:56Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-20T23:11:19Z",
+      "last_check_at": "2026-12-23T00:14:56Z",
       "consecutive_failure": 0,
-      "consecutive_success": 319,
+      "consecutive_success": 327,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -157,12 +158,12 @@
       "freshness_score": 100.0,
       "availability_7d": 100.0,
       "availability_30d": 100.0,
-      "avg_response_ms": 154.15151515151516,
-      "last_success_at": "2026-12-20T23:11:19Z",
+      "avg_response_ms": 163.94444444444446,
+      "last_success_at": "2026-12-23T00:14:56Z",
       "last_failure_at": null,
-      "last_check_at": "2026-12-20T23:11:19Z",
+      "last_check_at": "2026-12-23T00:14:56Z",
       "consecutive_failure": 0,
-      "consecutive_success": 319,
+      "consecutive_success": 327,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"
@@ -179,21 +180,21 @@
       "type": "single",
       "status": "active",
       "tier": "primary",
-      "score": 58.434,
-      "stability_score": 99.558,
+      "score": 58.431,
+      "stability_score": 99.537,
       "search_score": 0.0,
       "playback_score": 0.0,
       "latency_score": 85.0,
       "regional_score": 50.0,
       "freshness_score": 100.0,
       "availability_7d": 100.0,
-      "availability_30d": 99.115,
-      "avg_response_ms": 798.8484848484849,
-      "last_success_at": "2026-12-20T23:11:57Z",
+      "availability_30d": 99.074,
+      "avg_response_ms": 771.1111111111111,
+      "last_success_at": "2026-12-23T00:15:34Z",
       "last_failure_at": "2026-11-26T14:31:11Z",
-      "last_check_at": "2026-12-20T23:11:57Z",
+      "last_check_at": "2026-12-23T00:15:34Z",
       "consecutive_failure": 0,
-      "consecutive_success": 86,
+      "consecutive_success": 94,
       "global_status": "UNKNOWN",
       "regions_ok": [
         "CN"

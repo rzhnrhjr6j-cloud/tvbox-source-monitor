@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-25T00:03:23Z",
+  "generated_at": "2026-12-25T23:49:27Z",
   "urls": [
     {
       "name": "玉兔（16站）",
@@ -19,12 +19,16 @@
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/b3263164e0d31c99.json"
     },
     {
-      "name": "豆了（158站）",
+      "name": "豆了（159站）",
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/745561a3739c9b0c.json"
     },
     {
       "name": "1-艾旦（77站）",
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/38cbe3c0b35e754f.json"
+    },
+    {
+      "name": "直转点播（45站）",
+      "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/b5c046caab69a43d.json"
     }
   ]
 }

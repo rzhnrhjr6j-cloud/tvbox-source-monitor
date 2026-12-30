@@ -16,7 +16,7 @@
   {
    "name": "电视直播",
    "type": 0,
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/jars/63ee0f467430d520b4aa.m3u",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/jars/a171e77105c6bd6928b7.m3u",
    "playerType": 1,
    "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
    "logo": "http://epg.112114.xyz/logo/{name}.png"

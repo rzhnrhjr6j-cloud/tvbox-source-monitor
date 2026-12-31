@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-30T01:19:31Z",
+  "generated_at": "2026-12-31T01:00:02Z",
   "lives": [
     {
       "name": "合并直播 · 央视卫视地方（推荐）",
@@ -29,11 +29,6 @@
       "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
       "logo": "http://epg.112114.xyz/logo/{name}.png",
       "playerType": 1
-    },
-    {
-      "name": "尘墨",
-      "type": 0,
-      "url": "https://52xiaobai.cn/ceshi/zb.php"
     }
   ]
 }

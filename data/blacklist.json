@@ -3,15 +3,19 @@
     "黑名单：命中的 source 直接不进入检测池（不算失败，直接忽略）。",
     "用于永久屏蔽侵权、非法、或你明确不想收的来源。"
   ],
-  "urls": [],
+  "urls": [
+    "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json"
+  ],
   "hosts": [],
   "source_ids": [
     "9a4330fc96a7854ad56b9bb8e59884047426d9b0a71545af9c8f818825b628d8",
-    "4618ce298bbe0402d7728d5dc1f158ec329f19cfe5a3af254f90fe2d337fe789"
+    "4618ce298bbe0402d7728d5dc1f158ec329f19cfe5a3af254f90fe2d337fe789",
+    "bc23394efac6205535a5f696537669fb64ddc22ff989a313c848e3d81339243a"
   ],
   "url_prefixes": [],
   "reason": {
     "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json": "user-verified jar parsing failure",
-    "https://raw.githubusercontent.com/wokaotianshi123/jgcj/main/zytvbox.json": "user-verified jar parsing failure"
+    "https://raw.githubusercontent.com/wokaotianshi123/jgcj/main/zytvbox.json": "user-verified jar parsing failure",
+    "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json": "老刘备直连 raw.githubusercontent.com 在大陆不可达，改用 gh-proxy 加速入口"
   }
 }

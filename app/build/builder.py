@@ -124,17 +124,17 @@ class ConfigBuilder:
         statuses = [Status.ACTIVE]
         if bool(self.output_cfg.get("include_degraded", False)):
             statuses.extend([Status.DEGRADED, Status.RECOVERING])
-        all_sources = self.store.list_sources()
+        # data/blacklist.json 是权威排除清单：命中的旧源不能再进入候选池
+        # （例如已从白名单移除、但数据库仍残留 whitelisted=True 的直连地址）。
+        all_sources = [
+            source for source in self.store.list_sources()
+            if not self.policy.is_blacklisted(source.url)
+        ]
         for source in all_sources:
-            # 以 data/whitelist.json 为准：从白名单移除的条目不能因为数据库里
-            # 残留的旧标记继续享受白名单兜底（例如保留大陆不可达的直连地址）。
-            # 白名单文件为空时保留数据库原有标记（兼容单元测试与无白名单部署）。
-            if self.policy.whitelist:
-                source.whitelisted = bool(self.policy.whitelist.matches(
+            if not source.whitelisted:
+                source.whitelisted = self.policy.whitelist.matches(
                     source.url, source.url, source.id
-                ))
-            elif not source.whitelisted:
-                source.whitelisted = False
+                )
         candidates = [source for source in all_sources if source.status in statuses]
         seen = {source.id for source in candidates}
         # A whitelist entry is a manual, user-verified override.  It must stay

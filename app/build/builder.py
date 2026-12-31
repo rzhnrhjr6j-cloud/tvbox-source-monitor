@@ -126,10 +126,11 @@ class ConfigBuilder:
             statuses.extend([Status.DEGRADED, Status.RECOVERING])
         all_sources = self.store.list_sources()
         for source in all_sources:
-            if not source.whitelisted:
-                source.whitelisted = self.policy.whitelist.matches(
-                    source.url, source.url, source.id
-                )
+            # 以 data/whitelist.json 为准：从白名单移除的条目不能因为数据库里
+            # 残留的旧标记继续享受白名单兜底（例如保留大陆不可达的直连地址）。
+            source.whitelisted = bool(self.policy.whitelist.matches(
+                source.url, source.url, source.id
+            ))
         candidates = [source for source in all_sources if source.status in statuses]
         seen = {source.id for source in candidates}
         # A whitelist entry is a manual, user-verified override.  It must stay

@@ -404,6 +404,15 @@
         "playback-verified",
         "verified-2026-12-31"
       ]
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
+      "name": "老刘备(加速)",
+      "note": "2026-12-31晚实测：老刘备单仓经gh-proxy可达，淘片/虎牙采集2条m3u8实测可播",
+      "tags": [
+        "verified-2026-12-31",
+        "playback-verified"
+      ]
     }
   ]
 }

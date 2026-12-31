@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-31T15:57:08Z",
+  "generated_at": "2026-12-31T16:06:47Z",
   "urls": [
     {
       "name": "玉兔（16站）",
@@ -29,6 +29,14 @@
     {
       "name": "豆了（161站）",
       "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/745561a3739c9b0c.json"
+    },
+    {
+      "name": "豆瓣（54站）",
+      "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/61f7b4d715f5be1d.json"
+    },
+    {
+      "name": "豆瓣剧集（96站）",
+      "url": "https://fastly.jsdelivr.net/gh/rzhnrhjr6j-cloud/tvbox-source-monitor@main/dist/cdn/sources/4289ac700ceae4ac.json"
     },
     {
       "name": "360┃采集（10站）",

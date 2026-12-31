@@ -97,6 +97,13 @@ discovery:
       - '"csp_" "sites" extension:json'
       - '"jar" "sites" "parses" extension:json'
       - '"多仓" "urls" extension:json'
+      # 2026-12-31: 今晚实测可用的多仓入口按真实文件名/路径补搜，
+      # 原先把它们交给泛词搜索，命中率低。
+      - "filename:多仓订阅.json"
+      - "filename:tvboxmuti.json"
+      - "filename:duoo.json"
+      - "多仓订阅 in:path"
+      - "多仓 子仓 in:file extension:json"
     repo_queries:
       - "tvbox sources in:name,description,readme"
       - "tvbox 接口 in:name,description,readme"
@@ -138,6 +145,8 @@ discovery:
     seed_repos_per_run: 5
     seed_repos:
       # 已有真机播放证据、确认能出活源的仓库
+      # 2026-12-31: 多仓聚合仓（实测能产出可用子仓）
+      - noimank/tvbox
       - iahob/tvbox-config
       - Honghe-snow/honghetv
       - jenmay01/testtv

@@ -319,6 +319,91 @@
     {
       "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/tvbox.json",
       "name": "mrgaoshuiquan"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%A4%9A%E4%BB%93%E8%AE%A2%E9%98%85.json",
+      "name": "Lightconer多仓",
+      "note": "2026-12-31晚实测：9个子仓7个可加载，老刘备内2条m3u8实测可播；仓库每天更新",
+      "tags": [
+        "multi",
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvboxmuti.json",
+      "name": "noimank多仓",
+      "note": "2026-12-31晚实测：15个子仓4个可加载，心魔在线/Clun在线共14条m3u8实测可播",
+      "tags": [
+        "multi",
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://13x.us.ci/duoo.json",
+      "name": "哆哆多仓",
+      "note": "2026-12-31晚实测：14个子仓13个可加载，未逐条验证播放",
+      "tags": [
+        "multi",
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
+      "name": "王二小",
+      "note": "Lightconer多仓实测可加载子仓 2026-12-31",
+      "tags": [
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
+      "name": "老刘备",
+      "note": "Lightconer多仓实测子仓：淘片/虎牙采集2条m3u8实测可播 2026-12-31",
+      "tags": [
+        "verified-2026-12-31",
+        "playback-verified"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json",
+      "name": "小马",
+      "note": "Lightconer多仓实测可加载子仓 2026-12-31",
+      "tags": [
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
+      "name": "讴歌",
+      "note": "Lightconer多仓实测可加载子仓 2026-12-31",
+      "tags": [
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
+      "name": "4K小盒子",
+      "note": "Lightconer多仓实测可加载子仓 2026-12-31",
+      "tags": [
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
+      "name": "小盒子单仓",
+      "note": "Lightconer多仓实测可加载子仓 2026-12-31",
+      "tags": [
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://clun.top/box.json",
+      "name": "Clun在线",
+      "note": "2026-12-31晚实测：8个采集站m3u8拿到200/206且是有效媒体列表",
+      "tags": [
+        "playback-verified",
+        "verified-2026-12-31"
+      ]
     }
   ]
 }

@@ -4,7 +4,11 @@
     "匹配方式：归一化后的 URL 全等，或 host 全等，或 URL 前缀匹配。",
     "source_id 也可以（sha256 归一化 URL）。"
   ],
-  "urls": [],
+  "urls": [
+    "https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+    "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
+    "https://clun.top/box.json"
+  ],
   "hosts": [],
   "source_ids": [
     "e5e22b7e79834be5f8f9f9d48bc1f8b7b746fd466ac42300038de2a46d1c91b3",

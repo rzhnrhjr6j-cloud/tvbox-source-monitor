@@ -431,14 +431,23 @@ class DiscoveryAggregator:
                 continue
             if outcome.type != "multi" or not outcome.child_specs:
                 continue
+            # 2026-12-31: 子仓紧跟父多仓处理，不再排到所有顶层候选之后。
+            # 原来 queue.append() 是 BFS：GitHub 适配器每轮能产出几百个顶层候选，
+            # 300 个的处理额度在轮到子仓前就用完了，多仓（如 Lightconer 多仓订阅、
+            # noimank 多仓）expand 出来的可用子仓整批被饿死，永远进不了健康检测。
+            # 插到队首后，多仓一被接纳，它的子仓立刻获得准入机会；仍受同一
+            # max_candidates_per_run 硬上限约束，不会无限展开。
+            children = []
             for child in outcome.child_specs:
                 if child.source_id in seen_ids:
                     continue
-                queue.append((
+                seen_ids.add(child.source_id)
+                children.append((
                     Candidate(url=child.url, adapter="expansion", query=f"parent:{outcome.source_id}", name=child.name),
                     child.depth,
                     outcome.source_id,
                 ))
+            queue[0:0] = children
 
         admitted = [item for item in results if item.admitted]
         rejected = [item for item in results if not item.admitted]

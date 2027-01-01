@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-31T16:27:06Z",
+  "generated_at": "2027-01-01T00:50:24Z",
   "urls": [
     {
       "name": "玉兔（16站）",
@@ -19,12 +19,28 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/b3263164e0d31c99.json"
     },
     {
+      "name": "CandyMuj拾光仓库（64站）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/99ec6431ba95b9f2.json"
+    },
+    {
+      "name": "搜索 | 豆瓣[js]（298站）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/79ee931146bcb620.json"
+    },
+    {
       "name": "心魔自用（151站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/16ddbf15d95f3944.json"
     },
     {
-      "name": "豆了（161站）",
+      "name": "6-FongMI线路（33站）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/a830385a176237c9.json"
+    },
+    {
+      "name": "豆包（161站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/745561a3739c9b0c.json"
+    },
+    {
+      "name": "牛牛视频 #3（5站）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/e4b83efdb42d80a7.json"
     },
     {
       "name": "360┃采集（10站）",
@@ -35,7 +51,7 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/9ffb7e64b8f1937a.json"
     },
     {
-      "name": "豆瓣[py]（110站）",
+      "name": "Clun在线（110站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/778579afa6d1a3a2.json"
     },
     {

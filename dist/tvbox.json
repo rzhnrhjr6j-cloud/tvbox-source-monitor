@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2027-01-01T00:50:24Z",
+  "generated_at": "2027-01-01T01:20:01Z",
   "urls": [
     {
       "name": "玉兔（16站）",
@@ -37,10 +37,6 @@
     {
       "name": "豆包（161站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/745561a3739c9b0c.json"
-    },
-    {
-      "name": "牛牛视频 #3（5站）",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/e4b83efdb42d80a7.json"
     },
     {
       "name": "360┃采集（10站）",

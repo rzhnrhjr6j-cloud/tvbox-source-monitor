@@ -269,20 +269,26 @@ class DiscoveryAggregator:
         if self.store.seen_recently(outcome.normalized, self.reject_cooldown):
             existing = self.store.get_source(outcome.source_id)
             if existing is not None:
-                outcome.admitted = existing.status != Status.REJECTED
-                outcome.reason = "KNOWN"
-                outcome.name = existing.name
-                outcome.schema = existing.schema
-                outcome.type = existing.type
-                # The manual pool now carries real names, but these sources
-                # were first admitted when every string entry was named
-                # "manual".  Backfill the placeholder on re-seen.
-                if candidate.name and existing.name in (None, "", "manual"):
-                    existing.name = candidate.name
-                    self.store.upsert_source(existing)
+                # 2026-12-31: 已知多仓也要重新拉取并展开。旧逻辑对见过的源直接
+                # 返回 KNOWN，导致 noimank 多仓这类固定聚合入口永远不会再去读取
+                # 它最新列出的子仓，新出现的可用仓也进不了自动清单。
+                if existing.type == "multi" and self.expansion.get("enabled", True):
+                    pass
+                else:
+                    outcome.admitted = existing.status != Status.REJECTED
+                    outcome.reason = "KNOWN"
                     outcome.name = existing.name
-                return outcome
-            if parent_id is None:
+                    outcome.schema = existing.schema
+                    outcome.type = existing.type
+                    # The manual pool now carries real names, but these sources
+                    # were first admitted when every string entry was named
+                    # "manual".  Backfill the placeholder on re-seen.
+                    if candidate.name and existing.name in (None, "", "manual"):
+                        existing.name = candidate.name
+                        self.store.upsert_source(existing)
+                        outcome.name = existing.name
+                    return outcome
+            elif parent_id is None:
                 outcome.reason = "RECENTLY_REJECTED"
                 return outcome
 

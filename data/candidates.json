@@ -413,6 +413,33 @@
         "verified-2026-12-31",
         "playback-verified"
       ]
+    },
+    {
+      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+      "name": "FongMI线路",
+      "note": "noimank多仓子仓：2026-12-31实测可加载出33站配置（依赖jar，未逐条实播）",
+      "tags": [
+        "noimank-child",
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "name": "高天流云js",
+      "note": "noimank多仓子仓：2026-12-31实测可加载出298站配置（依赖jar，未逐条实播）",
+      "tags": [
+        "noimank-child",
+        "verified-2026-12-31"
+      ]
+    },
+    {
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "name": "健康家用",
+      "note": "noimank多仓子仓：2026-12-31实测可加载出64站配置（依赖jar，未逐条实播）",
+      "tags": [
+        "noimank-child",
+        "verified-2026-12-31"
+      ]
     }
   ]
 }

@@ -130,6 +130,11 @@ def _pick_name(config: Any, url: str, source: Source) -> str:
     often than the GitHub path is.  Failing that we fall back to ``owner/repo``
     for GitHub configs, and to the host otherwise.
     """
+    # 2026-12-31: 人工/多仓子仓自带的中文名称优先（如 Clun在线、FongMI线路、
+    # 老刘备(加速)），否则会被配置里第一个站点的名字顶掉，用户在清单里认不出来。
+    curated = _clean_name(getattr(source, "name", "") or "")
+    if 2 <= len(curated) <= 24 and _HAS_CJK.search(curated) and not curated.lower().endswith((".json", ".txt")):
+        return curated
     rows: list = []
     if isinstance(config, list):
         rows = config

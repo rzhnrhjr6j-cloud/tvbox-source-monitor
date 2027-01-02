@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2027-01-01T01:20:01Z",
+  "generated_at": "2027-01-02T01:13:12Z",
   "urls": [
     {
       "name": "玉兔（16站）",
@@ -45,6 +45,10 @@
     {
       "name": "看剧AI（10站）",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/9ffb7e64b8f1937a.json"
+    },
+    {
+      "name": "155资源（30站）",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/rzhnrhjr6j-cloud/tvbox-source-monitor/main/dist/sources/4683ada86ba4f770.json"
     },
     {
       "name": "Clun在线（110站）",
